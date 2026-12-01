@@ -51,14 +51,14 @@
     <p>When the game posts a score to a leaderboard (Latest Hour or Weekly Brawl), Unity stores your player ID, a name the game makes up for you from a word list (for example “SleepyTurnip#4821”), your score and some game details: your loop, or the week and stages; the game version; a check of the game’s data files; and a flag when a score looks altered (a changed save or device clock), so we can review it. Other players can see the name and the score, never your player ID. You can’t type a name. The leaderboards are run by Unity Gaming Services.</p>
 
     <h2 id="ads">Ads</h2>
-    <p>Last Call Heroes may show ads, and Unity LevelPlay chooses which partner shows each one. To show and measure ads, LevelPlay and its partners may collect:</p>
+    <p>Last Call Heroes doesn’t show ads yet. When it does, Unity LevelPlay chooses which partner shows each one. To show and measure ads, LevelPlay and its partners may collect:</p>
     <ul>
       <li>your device’s advertising identifier, if you allow it (on iPhone, through Apple’s tracking alert; on Android, unless you’ve deleted it in your phone’s settings)</li>
       <li>your IP address, and the rough location it implies</li>
       <li>your device type, operating system and language</li>
       <li>which ads you saw and tapped</li>
     </ul>
-    <p>These partners can show ads in the game. Each handles this data under its own privacy policy:</p>
+    <p>These partners may show ads in the game. Each handles this data under its own privacy policy:</p>
     <ul>
       <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity LevelPlay and Unity Ads</a></li>
     </ul>
@@ -66,7 +66,7 @@
     <h2 id="analytics">Analytics and crash reports</h2>
     <p>We use Google’s Firebase to learn how the game is played and to fix crashes:</p>
     <ul>
-      <li><strong>Google Analytics for Firebase</strong> records gameplay events, such as tutorial steps, boss fights won and lost, Last Calls, offline rewards collected and the features you use, along with a random session ID, Firebase’s app instance ID, your device type, operating system and the rough location your IP address implies. These events are not linked to your player ID.</li>
+      <li><strong>Google Analytics for Firebase</strong> records gameplay events, such as tutorial steps, boss fights won and lost, Last Calls, offline rewards collected and the features you use, along with a random session ID, Firebase’s app instance ID, on Android your device’s advertising ID (unless you’ve deleted it), your device type, operating system and the rough location your IP address implies. These events are not linked to your player ID.</li>
       <li><strong>Firebase Crashlytics</strong> sends a report when the game crashes: the device, the operating system and the state of the app. It never includes your saved game.</li>
       <li><strong>Firebase Remote Config</strong> downloads a few of the game’s settings so we can tune them without an update.</li>
     </ul>
@@ -100,7 +100,7 @@
     <p>Where we rely on our legitimate interest, you can object by contacting us.</p>
 
     <h2 id="rights">Your rights</h2>
-    <p>Depending on where you live, you may have the right to access, correct, port or delete your personal information, to object to its use, to withdraw consent and to complain to your privacy regulator. In Brazil these are your rights as a data subject under the LGPD (Law 13.709/2018), and the regulator is the ANPD. To use these rights, contact us with the player ID from <strong>Settings › Account</strong>: it’s what links your cloud save and leaderboard entries to you.</p>
+    <p>Depending on where you live, you may have the right to access, correct, port or delete your personal information, to object to its use, to withdraw consent and to complain to your privacy regulator. In Brazil, under the LGPD (Law 13.709/2018), you may also ask us to confirm that we process your data, to anonymise it, and to tell you who we share it with, and the regulator is the ANPD. To use these rights, contact us with the player ID from <strong>Settings › Account</strong>: it’s what links your cloud save and leaderboard entries to you.</p>
 
     <h2 id="retention">Transfers and retention</h2>
     <p>Unity, Google and the ad partners may process data outside your country, including in the United States. Your cloud save and account are kept until you delete them. Archived Weekly Brawl boards are kept as long as the board’s history is. Crashlytics keeps crash reports for 90 days, and Google deletes analytics data on the retention schedule set for the game. Partners keep data for the periods their policies state.</p>

@@ -39,26 +39,26 @@
     <h2 id="on-device">O que o jogo guarda no seu aparelho</h2>
     <p>Seu progresso, heróis, moedas, configurações e idioma ficam salvos no aparelho, junto com um ID de instalação aleatório, o nome de ranking que o jogo inventa para você e suas respostas de privacidade. Até você responder a tela de consentimento (onde ela aparece), os eventos de análise também esperam no aparelho. O jogo ainda guarda um registro próprio de eventos, que nunca sai do aparelho. Não pedimos seu nome, e-mail nem senha.</p>
 
-    <h2 id="account">Sua conta de jogo e o salvamento na nuvem</h2>
+    <h2 id="account">Sua conta de jogo e o progresso na nuvem</h2>
     <p>Para proteger seu progresso entre aparelhos, o jogo entra sozinho no Unity Gaming Services, sem senha, e liga essa conta ao Game Center no iPhone ou ao Google Play Games no Android quando você está conectado a eles. A Unity dá à conta um ID de jogador aleatório, que o jogo mostra em <strong>Ajustes › Conta</strong>. Com essa conta, a Unity guarda para nós:</p>
     <ul>
-      <li>uma cópia do seu jogo salvo, com o ID do salvamento, seu ID de instalação, um número de revisão e um resumo curto: sua melhor fase, loop, Memórias, Brasas, tempo de jogo, quando jogou pela última vez e o modelo do aparelho (por exemplo, “iPhone15,2”), para o jogo distinguir duas cópias;</li>
+      <li>uma cópia do seu jogo salvo, com o ID do progresso, seu ID de instalação, um número de revisão e um resumo curto: sua melhor fase, loop, Memórias, Brasas, tempo de jogo, quando jogou pela última vez e o modelo do aparelho (por exemplo, “iPhone15,2”), para o jogo distinguir duas cópias;</li>
       <li>seu ID de jogador do Game Center ou do Google Play Games, que liga a conta.</li>
     </ul>
-    <p>A conta, o salvamento na nuvem e os rankings funcionam qualquer que seja sua resposta na tela de consentimento, porque fazem parte do jogo. Os serviços da Unity também enviam à Unity os próprios dados técnicos, como um ID de instalação. A Unity trata esses dados conforme a <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
+    <p>A conta, o progresso na nuvem e os rankings funcionam qualquer que seja sua resposta na tela de consentimento, porque fazem parte do jogo. Os serviços da Unity também enviam à Unity os próprios dados técnicos, como um ID de instalação. A Unity trata esses dados conforme a <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a>.</p>
 
     <h2 id="leaderboards">Rankings</h2>
-    <p>Quando o jogo envia uma pontuação a um ranking (Latest Hour ou Briga da Semana), a Unity guarda seu ID de jogador, um nome que o jogo inventa para você a partir de uma lista de palavras (por exemplo, “SleepyTurnip#4821”), sua pontuação e alguns detalhes do jogo: seu loop, ou a semana e as fases; a versão do jogo; uma checagem dos arquivos de dados do jogo; e um aviso quando a pontuação parece alterada (salvamento ou relógio do aparelho mexidos), para podermos revisá-la. Os outros jogadores podem ver o nome e a pontuação, nunca seu ID de jogador. Você não digita nome nenhum. Os rankings rodam no Unity Gaming Services.</p>
+    <p>Quando o jogo envia uma pontuação a um ranking (Melhor hora ou Briga da Semana), a Unity guarda seu ID de jogador, um nome que o jogo inventa para você a partir de uma lista de palavras (por exemplo, “SleepyTurnip#4821”), sua pontuação e alguns detalhes do jogo: seu loop, ou a semana e as fases; a versão do jogo; uma checagem dos arquivos de dados do jogo; e um aviso quando a pontuação parece alterada (progresso salvo ou relógio do aparelho mexidos), para podermos revisá-la. Os outros jogadores podem ver o nome e a pontuação, nunca seu ID de jogador. Você não digita nome nenhum. Os rankings rodam no Unity Gaming Services.</p>
 
     <h2 id="ads">Anúncios</h2>
-    <p>O Last Call Heroes pode mostrar anúncios, e o Unity LevelPlay escolhe qual parceiro mostra cada um. Para mostrar e medir anúncios, o LevelPlay e seus parceiros podem coletar:</p>
+    <p>O Last Call Heroes ainda não mostra anúncios. Quando mostrar, o Unity LevelPlay escolhe qual parceiro mostra cada um. Para mostrar e medir anúncios, o LevelPlay e seus parceiros podem coletar:</p>
     <ul>
       <li>o identificador de publicidade do aparelho, se você permitir (no iPhone, pelo alerta de rastreamento da Apple; no Android, a menos que você o tenha apagado nas configurações do celular)</li>
       <li>seu endereço IP e a localização aproximada que ele indica</li>
       <li>o tipo de aparelho, o sistema operacional e o idioma</li>
       <li>quais anúncios você viu e tocou</li>
     </ul>
-    <p>Estes parceiros podem mostrar anúncios no jogo. Cada um trata esses dados conforme a própria política de privacidade:</p>
+    <p>Estes parceiros poderão mostrar anúncios no jogo. Cada um trata esses dados conforme a própria política de privacidade:</p>
     <ul>
       <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity LevelPlay e Unity Ads</a></li>
     </ul>
@@ -66,7 +66,7 @@
     <h2 id="analytics">Análises e relatórios de falha</h2>
     <p>Usamos o Firebase, do Google, para entender como o jogo é jogado e corrigir falhas:</p>
     <ul>
-      <li><strong>Google Analytics para Firebase</strong> registra eventos do jogo, como passos do tutorial, bosses vencidos e perdidos, Saideiras, recompensas offline e os recursos que você usa, junto com um ID de sessão aleatório, o ID de instância do app do Firebase, o tipo de aparelho, o sistema operacional e a localização aproximada que o IP indica. Esses eventos não são ligados ao seu ID de jogador.</li>
+      <li><strong>Google Analytics para Firebase</strong> registra eventos do jogo, como passos do tutorial, chefes vencidos e perdidos, Saideiras, recompensas offline e os recursos que você usa, junto com um ID de sessão aleatório, o ID de instância do app do Firebase, no Android o identificador de publicidade do aparelho (a menos que você o tenha apagado), o tipo de aparelho, o sistema operacional e a localização aproximada que o IP indica. Esses eventos não são ligados ao seu ID de jogador.</li>
       <li><strong>Firebase Crashlytics</strong> envia um relatório quando o jogo falha: o aparelho, o sistema operacional e o estado do app. Nunca inclui seu jogo salvo.</li>
       <li><strong>Firebase Remote Config</strong> baixa algumas configurações do jogo para podermos ajustá-las sem atualização.</li>
     </ul>
@@ -82,7 +82,7 @@
     </ul>
 
     <h2 id="delete">Apagar seus dados</h2>
-    <p>No jogo, <strong>Ajustes › Conta › Excluir conta</strong> apaga seu salvamento na nuvem, suas entradas nos rankings atuais e sua conta Unity. Se você estiver offline, o jogo envia o pedido na próxima conexão; se você apagar o jogo antes disso, o pedido se perde, então peça por e-mail. Depois você pode continuar jogando neste aparelho ou apagá-lo também. Os rankings da Briga da Semana de semanas passadas ficam arquivados e não podem ser alterados: suas entradas lá guardam seu ID de jogador, o nome inventado, sua pontuação e os detalhes do jogo descritos acima. Análises e relatórios de falha não são ligados à sua conta, então são apagados no prazo do Google (veja <a href="#retention">Transferências e retenção</a>). Você também pode pedir por e-mail (<a href="/lastcallheroes/support/#delete-data">como pedir</a>).</p>
+    <p>No jogo, <strong>Ajustes › Conta › Excluir conta</strong> apaga seu progresso na nuvem, suas entradas nos rankings atuais e sua conta Unity. Se você estiver offline, o jogo envia o pedido na próxima conexão; se você apagar o jogo antes disso, o pedido se perde, então peça por e-mail. Depois você pode continuar jogando neste aparelho ou apagá-lo também. Os rankings da Briga da Semana de semanas passadas ficam arquivados e não podem ser alterados: suas entradas lá guardam seu ID de jogador, o nome inventado, sua pontuação e os detalhes do jogo descritos acima. Análises e relatórios de falha não são ligados à sua conta, então são apagados no prazo do Google (veja <a href="#retention">Transferências e retenção</a>). Você também pode pedir por e-mail (<a href="/lastcallheroes/support/#delete-data">como pedir</a>).</p>
 
     <h2 id="reminders">Lembretes</h2>
     <p>Os lembretes são notificações locais planejadas no seu aparelho, no máximo duas por dia e nunca à noite, e não temos servidor de notificações. No iPhone, eles chegam em silêncio na Central de Notificações, sem um pedido do sistema. O Android 13 e posteriores pedem permissão na primeira vez que um lembrete vai sair. Você pode desligá-los em <strong>Ajustes › Lembretes</strong>, no jogo, ou nas configurações do celular.</p>
@@ -100,10 +100,10 @@
     <p>Quando usamos o legítimo interesse, você pode se opor falando conosco.</p>
 
     <h2 id="rights">Seus direitos</h2>
-    <p>Conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018) e as leis de outros países, você pode pedir confirmação e acesso aos seus dados, correção, portabilidade, anonimização ou exclusão, informação sobre com quem eles são compartilhados, revogar o consentimento, se opor a um uso e reclamar à Autoridade Nacional de Proteção de Dados (ANPD). Para exercer esses direitos, fale conosco com o ID de jogador de <strong>Ajustes › Conta</strong>: é ele que liga seu salvamento na nuvem e suas entradas nos rankings a você.</p>
+    <p>Conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018) e as leis de outros países, você pode pedir confirmação e acesso aos seus dados, correção, portabilidade, anonimização ou exclusão, informação sobre com quem eles são compartilhados, revogar o consentimento, se opor a um uso e reclamar à Autoridade Nacional de Proteção de Dados (ANPD). Para exercer esses direitos, fale conosco com o ID de jogador de <strong>Ajustes › Conta</strong>: é ele que liga seu progresso na nuvem e suas entradas nos rankings a você.</p>
 
     <h2 id="retention">Transferências e retenção</h2>
-    <p>A Unity, o Google e os parceiros de anúncios podem tratar dados fora do seu país, inclusive nos Estados Unidos. Seu salvamento na nuvem e sua conta ficam guardados até você apagá-los. Os rankings arquivados da Briga da Semana ficam guardados enquanto o histórico do ranking existir. O Crashlytics guarda relatórios de falha por 90 dias, e o Google apaga os dados de análise no prazo definido para o jogo. Os parceiros guardam dados pelos prazos das suas políticas.</p>
+    <p>A Unity, o Google e os parceiros de anúncios podem tratar dados fora do seu país, inclusive nos Estados Unidos. Seu progresso na nuvem e sua conta ficam guardados até você apagá-los. Os rankings arquivados da Briga da Semana ficam guardados enquanto o histórico do ranking existir. O Crashlytics guarda relatórios de falha por 90 dias, e o Google apaga os dados de análise no prazo definido para o jogo. Os parceiros guardam dados pelos prazos das suas políticas.</p>
 
     <h2 id="contact">Contato</h2>
     <p>O encarregado de dados da Dunkstone responde perguntas e pedidos sobre suas informações: <a href="mailto:contact@dunkstone.com">contact@dunkstone.com</a>.</p>
