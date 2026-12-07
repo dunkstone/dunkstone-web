@@ -126,13 +126,15 @@ h2 { font-family: 'Arial Black', Arial, sans-serif; font-weight: 900; font-size:
 .footer-brand img { width: 32px; height: 32px; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-left: auto; font-size: 12px; font-weight: 700; }
 .footer-links a { color: var(--muted); padding: 6px 0; transition: color var(--fast) var(--ease); }
+.footer-social { display: flex; gap: 18px; font-size: 16px; }
+.footer-social a { display: inline-flex; padding: 6px 0; color: var(--muted); transition: color var(--fast) var(--ease); }
 .footer-copy, .footer-top { font-size: 11px; color: var(--stone); margin: 0; }
 .footer-top { transition: color var(--fast) var(--ease); }
 .footer-top span { display: inline-flex; margin-left: 10px; font-size: 13px; vertical-align: -2px; }
 /* Icons: the shared sprite (assets/icons.svg), sized by the font size of the span around them. */
 .icon { display: inline-block; width: 1em; height: 1em; flex: none; overflow: visible; }
 .button .icon, .hero-bottom a .icon, .footer-top .icon, .header nav .icon { transition: transform var(--fast) var(--ease); }
-.header nav a:hover, .header nav a:hover span, .hero-bottom a:hover, .footer-links a:hover, .footer-top:hover, .header-contact:hover > span { color: var(--paper); }
+.header nav a:hover, .header nav a:hover span, .hero-bottom a:hover, .footer-links a:hover, .footer-social a:hover, .footer-top:hover, .header-contact:hover > span { color: var(--paper); }
 .header-contact:hover { border-color: var(--stone); background: var(--coal); }
 .skip-link { position: fixed; top: 10px; left: 10px; background: var(--paper); color: var(--ink); padding: 16px; z-index: 10; transform: translateY(-150%); }
 .skip-link:focus { transform: translateY(0); }

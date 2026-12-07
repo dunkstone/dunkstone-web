@@ -47,7 +47,7 @@ It sends every URL in `sitemap.xml` to IndexNow, which Bing (and Yandex, Naver, 
 ## Rules
 
 **Pages**
-- The footer is the studio's and the same on every page: Games · Studio · Contact. It never links to one game's pages.
+- The footer is the studio's and the same on every page: Games · Studio · Contact, then the studio's Instagram and TikTok (@dunkstonegames) as icons. It never links to one game's pages or accounts. The home page's Organization JSON-LD lists the same profiles in `sameAs`.
 - The header is the stone home, then the page group's nav (the studio's, or the game's), then Contact.
 - Each page holds its own copy of the header and footer, so change them on every page together.
 - Each page has its own title, description, canonical URL and sharing tags. Indexable pages are listed in `sitemap.xml`, with a `lastmod`.
