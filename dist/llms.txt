@@ -1,6 +1,6 @@
 # Dunkstone
 
-> Dunkstone is a two-founder independent studio making mobile games for iOS and Android. Its first game, Cargo Ahoy, is out now on the App Store.
+> Dunkstone is an independent studio making mobile games for iOS and Android. Its first game, Cargo Ahoy, is out now on the App Store.
 
 Dunkstone's site speaks for the studio; each game has its own pages at dunkstone.com/<game>/. Contact: contact@dunkstone.com.
 
