@@ -32,7 +32,7 @@
   <main id="main" class="legal shell">
     <p class="section-label"><a class="back-link" href="/cargoahoy/"><span aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-left"></use></svg></span> CARGO AHOY</a></p>
     <h1>Privacy policy</h1>
-    <p class="legal-date">Last updated: November 14, 2026</p>
+    <p class="legal-date">Last updated: December 10, 2026</p>
     <p>Dunkstone (“we”), an independent game studio in Canada, makes Cargo Ahoy and is responsible for the information this policy describes. It explains what happens to your information when you play.</p>
 
     <h2 id="on-device">What the game keeps on your device</h2>
@@ -64,15 +64,26 @@
       <li><strong>Firebase Crashlytics</strong> sends a report when the game crashes: the device, the operating system, the state of the app and your support code. It never includes your saved game.</li>
       <li><strong>Firebase Remote Config</strong> downloads the game’s settings, such as ad timing, so we can adjust them without an update.</li>
     </ul>
-    <p>Nothing is sent before you’ve answered the consent questions. If you refuse on our consent screen, analytics runs in Google’s consent mode, which sends events without identifiers. If you accept but don’t allow tracking in Apple’s alert, analytics still measures the game, but none of it is used for advertising. Google handles this data under the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+    <p>Nothing is sent before you’ve answered the consent questions. If you refuse on our consent screen, analytics runs in Google’s consent mode, which sends events without identifiers. Analytics is also linked to Google Ads, so Google can tell which of its ads brought an install and what those players did next (see <a href="#campaigns">Ad campaigns</a>). If you accept but don’t allow tracking in Apple’s alert, analytics still measures the game, but tells Google not to use it for ads. Google handles this data under the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+
+    <h2 id="campaigns">Ad campaigns</h2>
+    <p>When we advertise Cargo Ahoy, we measure which campaign brought each install. Google Ads campaigns are measured through Firebase (above). Meta and TikTok campaigns are measured through Tenjin, our attribution partner. Tenjin receives:</p>
+    <ul>
+      <li>the install, and the first run you finish</li>
+      <li>the ads you watch, with the revenue each one earns us</li>
+      <li>purchases, with their price</li>
+      <li>your device type, operating system, an ID your phone gives our apps, your IP address and the rough location it implies</li>
+      <li>your device’s advertising identifier, only if you allow it (on iPhone, through Apple’s tracking alert; on Android, unless you’ve deleted it in your phone’s settings)</li>
+    </ul>
+    <p>Tenjin never receives your saved game. It tells Meta and TikTok which of their ads led to an install and what those players did next, and it reports to Apple’s own ad measurement (SKAdNetwork and AdAttributionKit), which counts installs without identifying you. Tenjin starts only after you’ve answered the consent questions. If you refuse on our consent screen, it stays off. In the United States, opting out in Your Privacy Choices stops Tenjin entirely. Tenjin handles this data under <a href="https://tenjin.com/privacy/">Tenjin’s privacy policy</a>.</p>
 
     <h2 id="choices">Your choices</h2>
     <ul>
-      <li><strong>Consent:</strong> if your store’s country (your App Store or Google Play country, or your device’s region until the store has told the game) is in the European Economic Area, the United Kingdom or Switzerland, or we can’t tell where it is, the game’s own consent screen asks before any ad loads, with two equal buttons, Accept and Refuse. It appears once, the first time you leave the results of your first run. If you refuse, you still see ads, just not personalised ones, and every reward works the same. Your answer is saved on your device and passed to Unity LevelPlay, which passes it to every partner in its auction.</li>
+      <li><strong>Consent:</strong> if your store’s country (your App Store or Google Play country, or your device’s region until the store has told the game) is in the European Economic Area, the United Kingdom or Switzerland, or we can’t tell where it is, the game’s own consent screen asks before any ad loads, with two equal buttons, Accept and Refuse. It appears once, the first time you leave the results of your first run. If you refuse, you still see ads, just not personalised ones, and every reward works the same. Your answer is saved on your device and passed to Unity LevelPlay, which passes it to every partner in its auction. It also decides whether Tenjin runs.</li>
       <li><strong>Tracking on iPhone:</strong> Apple’s alert asks whether apps may track you. Where our consent screen shows, Apple’s alert follows only if you accept, and never after you refuse. Your answer to Apple always wins: if you don’t allow tracking, accepting our consent screen doesn’t change that. You can change it in iOS Settings at any time.</li>
       <li><strong>Advertising ID on Android:</strong> you can reset or delete it in your phone’s Settings › Privacy › Ads. Ads then stop being personalised by it.</li>
       <li><strong>Changing your mind:</strong> in Europe, the UK and Switzerland, the game’s Settings shows Privacy choices, which reopens our consent screen. Settings also shows your answer to Apple’s tracking alert, which only iOS Settings can change.</li>
-      <li><strong>United States:</strong> the game’s Settings shows Your Privacy Choices. There you can opt out of the sale or sharing of your personal information with our ad partners. Your choice is saved on your device and passed to Unity LevelPlay at once.</li>
+      <li><strong>United States:</strong> the game’s Settings shows Your Privacy Choices. There you can opt out of the sale or sharing of your personal information with our ad and attribution partners. Your choice is saved on your device, passed to Unity LevelPlay at once, and stops Tenjin.</li>
       <li><strong>Removing ads:</strong> Remove Ads stops interstitial ads. Ads you choose to watch stay available.</li>
     </ul>
 
@@ -88,6 +99,7 @@
     <h2 id="legal-bases">Why we may use it</h2>
     <ul>
       <li><strong>Personalised ads and tracking:</strong> your consent, given on our consent screen and in Apple’s tracking alert. You can take it back at any time in the game’s Settings or in iOS Settings.</li>
+      <li><strong>Ad campaign measurement:</strong> your consent, given on our consent screen. You can take it back at any time in the game’s Settings.</li>
       <li><strong>Analytics:</strong> your consent. If you refuse, Google’s consent mode measures the game without identifiers, under our legitimate interest in seeing how the game is played.</li>
       <li><strong>Ads that aren’t personalised:</strong> our legitimate interest in keeping the game free.</li>
       <li><strong>Crash reports:</strong> our legitimate interest in fixing the game.</li>
@@ -99,7 +111,7 @@
     <p>Depending on where you live, you may have the right to access, correct or delete your personal information, to object to its use, and to complain to your privacy regulator. To use these rights, contact us with the support code from the game’s Settings: it’s what links your analytics and crash reports to you, and we can delete them with it (<a href="/cargoahoy/support/#delete-data">how to ask</a>). We don’t hold your name or email address, so requests about ad data may go to the partners above.</p>
 
     <h2 id="retention">Transfers and retention</h2>
-    <p>Google, Unity and the ad partners may process data outside your country, including in the United States. They keep it for the periods their policies state, and Google deletes our analytics data on the retention schedule set for the game. Crashlytics keeps crash reports for 90 days. We can delete your analytics and crash reports sooner if you ask. Saved game data stays on your device until you delete the game.</p>
+    <p>Google, Unity, Tenjin and the ad partners may process data outside your country, including in the United States. They keep it for the periods their policies state, and Google deletes our analytics data on the retention schedule set for the game. Crashlytics keeps crash reports for 90 days. We can delete your analytics and crash reports sooner if you ask. Saved game data stays on your device until you delete the game.</p>
 
     <h2 id="contact">Contact</h2>
     <p>Dunkstone’s privacy officer answers questions and requests about your information: <a href="mailto:contact@dunkstone.com">contact@dunkstone.com</a>.</p>
